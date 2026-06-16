@@ -19,7 +19,7 @@ public class IdadePessoa {
     }
 
     public void verificarIdade() {
-        System.out.println("\n    EXERCÍCIO IDADEPESSOA");
+        System.out.println("\n    EXERCÍCIO 2 - IDADEPESSOA");
         if (this.idade < 18) {
             System.out.printf("""
                     =================================

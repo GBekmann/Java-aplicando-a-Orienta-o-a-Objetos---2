@@ -26,6 +26,26 @@ public class Produto {
     public void aplicarDesconto(double percentual){
         double desconto = preco * (percentual / 100);
         preco -= desconto;
+
+        System.out.printf("""
+                      PROMOÇÃO IMPERDÍVEL
+                ==================================
+                Produto: %s
+                Preço: R$%.2f
+                ==================================
+                """,this.getNome(), this.getPreco());
+    }
+
+    public void exibirInformacoesProduto(){
+        System.out.printf("""
+                \n
+                      EXERCÍCIO 3 - PRODUTO
+                ==================================
+                Produto: %s
+                Preco: R$%.2f
+                ==================================\n
+                """, this.getNome(), this.getPreco());
+
     }
 
 }

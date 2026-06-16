@@ -21,7 +21,7 @@ public class ContaBancaria {
 
     public void imprimirInformacoes(){
         System.out.printf("""
-                     EXERCÍCIO CONTA BANCÁRIA
+                    EXERCÍCIO 1 - CONTA BANCÁRIA
                 ====================================
                 Titular: %s
                 N° da conta: %d

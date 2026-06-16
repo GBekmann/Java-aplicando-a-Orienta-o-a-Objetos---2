@@ -90,14 +90,15 @@ public class Aluno {
         double notaFinal = (nota1 + nota2 + nota3 + nota4) /4;
         String resultadoAnoLetivo = "";
 
-        if (notaFinal >6) {
+        if (notaFinal >= 7) {
             resultadoAnoLetivo = "APROVADO";
-        } else if(notaFinal <= 6) {
+        } else if(notaFinal < 7) {
             resultadoAnoLetivo = "REPROVADO";
         }
 
         System.out.printf("""
-                       EXERCÍCIO 4 - ALUNO
+               \n
+                      EXERCÍCIO 4 - ALUNO
                 =================================
                 Aluno: %s
                 ---------------------------------
@@ -108,7 +109,8 @@ public class Aluno {
                 ---------------------------------
                 Nota final: %.2f
                 =================================
-                        %s
+                          %s
+                \n
                 """, this.nome, this.nota1, this.nota2, this.nota3, this.nota4, notaFinal, resultadoAnoLetivo);
 
     }

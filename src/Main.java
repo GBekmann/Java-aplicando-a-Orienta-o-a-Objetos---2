@@ -17,31 +17,16 @@ public class Main{
 
         //Exercício 3 - Produto
         Produto produtoAleatorio = new Produto("Celular Motorola", 2500.25);
-        System.out.printf("""
-                \n
-                      EXERCÍCIO 3 - PRODUTO
-                ==================================
-                Produto: %s
-                Preco: R$%.2f
-                ==================================
-                """, produtoAleatorio.getNome(), produtoAleatorio.getPreco());
-
+        produtoAleatorio.exibirInformacoesProduto();
         produtoAleatorio.aplicarDesconto(10);
-        System.out.printf("""
-                       ##  NOVO PREÇO  ##
-                ==================================
-                Produto: %s
-                Preco: R$%.2f
-                ==================================\n
-                """, produtoAleatorio.getNome(), produtoAleatorio.getPreco());
 
         // Exercício 4 - Aluno
         Aluno alunoAleatorio = new Aluno();
         alunoAleatorio.setNome("Vinícius");
         alunoAleatorio.setNota1(10);
         alunoAleatorio.setNota2(6.5);
-        alunoAleatorio.setNota3(8);
-        alunoAleatorio.setNota4(7);
+        alunoAleatorio.setNota3(2);
+        alunoAleatorio.setNota4(5);
         alunoAleatorio.calcularMedia();
 
         // Exercício 5 - Livro
